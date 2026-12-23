@@ -1,18 +1,26 @@
-# 💫 About Me:
-Hi, I'm Kiana Hashemi 👋<br><br>🎓 Computer Science Graduate | 🖥️ Front-End Developer<br>💡 Passionate about creating engaging user interfaces<br>🚀 Currently working with TypeScript, JavaScript, React, Vite, and Next.js<br>🌟 Focused on front-end development, but also skilled in other areas
+<img src="./assets/banner.webp" alt="Kiana Hashemi, Frontend Developer" width="100%">
 
+### Hi, I'm Kiana 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kiana-hashemi-06b968222) 
+I'm a frontend developer in Tehran who loves React and TypeScript, and I'm happy to follow a feature all the way to the API and the server when it needs it.
 
-# 💻 Tech Stack:
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-# 📊 GitHub Stats:
-[![GitHub Streak](https://streak-stats.demolab.com?user=Kiana8181&theme=tokyonight)](https://git.io/streak-stats)<br/>
+- 🏢 At work I'm on the core team of **Rayten**, an enterprise micro-frontend platform built with Webpack Module Federation. I develop the shared libraries and the host app that every module depends on, and I work on keeping them fast.
+- 🔌 I designed and built its **remote-bridge**: a typed event layer that lets separately loaded micro-frontends talk to the host without importing each other.
+- 🎓 For my M.Sc. thesis I built **[Phylo-Framework](https://phylo.computimm.com)**, a full-stack app that helps immunology researchers compare the results of four scientific methods. [See the code](https://github.com/ComputImm/Phylo-Framework)
+- 📚 Right now I'm reading *You Don't Know JS Yet* and going deeper into JavaScript.
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Kiana8181&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<a href="https://www.linkedin.com/in/kiana-hashemi-06b968222"><img src="./assets/linkedin.svg" alt="LinkedIn" width="40"></a>&nbsp;
+<a href="mailto:kianahashemi8@gmail.com"><img src="./assets/gmail.svg" alt="Email" width="40"></a>
 
----
-[![](https://visitcount.itsvg.in/api?id=Kiana8181&icon=0&color=0)](https://visitcount.itsvg.in)
+### What I work with
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="./assets/stack.svg" alt="React, TypeScript, JavaScript, Next.js, Material UI, Tailwind CSS, HTML, CSS, Webpack, Vite, Python, FastAPI, PostgreSQL, Prisma, Docker, Nginx, GitHub Actions, Linux, Git, Figma" width="500">
+
+### My activity
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg"><img src="./assets/activity-light.svg" alt="Chart of my weekly GitHub contributions over the last 12 months" width="100%"></picture>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark.svg"><img src="./assets/numbers-light.svg" alt="My GitHub contribution numbers" width="408"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg"><img src="./assets/languages-light.svg" alt="Languages in my commits, mostly TypeScript" width="408"></picture>
+</p>

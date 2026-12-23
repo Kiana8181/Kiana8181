@@ -1,0 +1,6 @@
+{
+  "note": "Share of file types across my own commits in all repositories, private work included. Each language counts once per commit. Python includes notebooks. Duplicate commits and merges are left out.",
+  "commits": 3503,
+  "counted": "December 2026",
+  "languages": { "TypeScript": 2126, "CSS": 292, "JavaScript": 254, "HTML": 238, "Python": 192, "Other": 114 }
+}

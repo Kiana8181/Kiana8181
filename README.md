@@ -5,7 +5,6 @@
 I'm a frontend developer who loves React and TypeScript, and I'm happy to follow a feature all the way to the API and the server when it needs it.
 
 - 🏢 At work I'm on the core team of **Rayten**, an enterprise micro-frontend platform built with Webpack Module Federation. I develop the shared libraries and the host app that every module depends on, and I work on keeping them fast.
-- 🔌 I designed and built its **remote-bridge**: a typed event layer that lets separately loaded micro-frontends talk to the host without importing each other.
 - 🎓 For my M.Sc. thesis I built **[Phylo-Framework](https://phylo.computimm.com)**, a full-stack app that helps immunology researchers compare the results of four scientific methods. [See the code](https://github.com/ComputImm/Phylo-Framework)
 
 <a href="https://kiana-hashemi.ir"><img src="./assets/portfolio.svg" alt="Portfolio" width="40"></a>&nbsp;
